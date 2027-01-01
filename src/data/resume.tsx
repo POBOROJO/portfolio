@@ -5,7 +5,7 @@ export const DATA = {
   name: "Parijat Bhattacharjee",
   initials: "PB",
   url: "https://github.com/POBOROJO",
-  location: "Guwahati, Assam",
+  location: "Bangalore, Karnataka",
   locationLink: "",
   description:
     "Software Engineer building real-time, LLM-powered voice systems on a distributed Java/Spring Boot backend with Kafka, Asterisk, and Azure LLMs and STT/TTS, along with full-stack web projects. Passionate about AI, frontend, and backend technologies, constantly exploring new challenges and building innovative solutions. Find me on GitHub, LinkedIn, and X, always sharing new projects and insights.",
