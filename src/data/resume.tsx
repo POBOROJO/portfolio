@@ -80,7 +80,7 @@ export const DATA = {
       },
       "Download CV": {
         name: "Download Resume",
-        url: "https://drive.google.com/file/d/1tDxKn23v96Cz3WoOPfHZUORFL3NtG7wv/view?usp=sharing",
+        url: "https://drive.google.com/file/d/11Ww-CD8yRhoRgmthptYC5D-Vye0Exb8n/view?usp=sharing",
         icon: Icons.download,
         navbar: true,
       },
